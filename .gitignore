@@ -1,0 +1,4 @@
+# 1. Virtual Environments
+venv/
+.venv/
+env/

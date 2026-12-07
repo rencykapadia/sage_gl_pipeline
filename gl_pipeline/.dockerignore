@@ -1,0 +1,13 @@
+# Keep data, secrets and local clutter out of the image
+data/
+raw/
+staging/
+published/
+*.xlsx
+*.csv
+.env
+*.log
+__pycache__/
+*.pyc
+.git/
+.vscode/
